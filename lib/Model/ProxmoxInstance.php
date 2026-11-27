@@ -65,7 +65,7 @@ class ProxmoxInstance implements ModelInterface, ArrayAccess, \JsonSerializable
         'status' => 'string',
         'last_seen_at' => '\DateTime',
         'last_error' => 'string',
-        'version' => 'array<string,string>',
+        'version' => 'array<string,mixed>',
         'template_vmid' => 'int',
         'template_alpine_version' => 'string',
         'template_built_at' => '\DateTime',
@@ -684,7 +684,7 @@ class ProxmoxInstance implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Gets version
      *
-     * @return array<string,string>|null
+     * @return array<string,mixed>|null
      */
     public function getVersion()
     {
@@ -694,7 +694,7 @@ class ProxmoxInstance implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets version
      *
-     * @param array<string,string>|null $version Observed `GET /version` snapshot (release, repoid). Observed state, so it is whatever the last probe saw and is never authoritative.
+     * @param array<string,mixed>|null $version Observed `GET /version` snapshot (release, repoid). Observed state, so it is whatever the last probe saw and is never authoritative.
      *
      * @return self
      */

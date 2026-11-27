@@ -66,7 +66,7 @@ class Swarm implements ModelInterface, ArrayAccess, \JsonSerializable
         'public_host' => 'string',
         'roles' => 'string[]',
         'last_seen_at' => '\DateTime',
-        'capacity' => 'array<string,string>',
+        'capacity' => 'array<string,mixed>',
         'labels' => 'array<string,string>',
         'ingress_installed_at' => '\DateTime',
         'ingress_error' => 'string',
@@ -775,7 +775,7 @@ class Swarm implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Gets capacity
      *
-     * @return array<string,string>|null
+     * @return array<string,mixed>|null
      */
     public function getCapacity()
     {
@@ -785,7 +785,7 @@ class Swarm implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets capacity
      *
-     * @param array<string,string>|null $capacity Observed capacity snapshot (cpu/mem/nodes), reconciled from the swarm — whatever {@see \\App\\Service\\Swarm\\SwarmHealth::$capacity} carried at the last successful probe.
+     * @param array<string,mixed>|null $capacity Observed capacity snapshot (cpu/mem/nodes), reconciled from the swarm — whatever {@see \\App\\Service\\Swarm\\SwarmHealth::$capacity} carried at the last successful probe.
      *
      * @return self
      */

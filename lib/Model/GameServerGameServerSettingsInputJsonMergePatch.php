@@ -58,7 +58,7 @@ class GameServerGameServerSettingsInputJsonMergePatch implements ModelInterface,
      * @var string[]
      */
     protected static $openAPITypes = [
-        'settings' => 'array<string,string>',
+        'settings' => 'array<string,mixed>',
         'version' => 'string'
     ];
 
@@ -300,7 +300,7 @@ class GameServerGameServerSettingsInputJsonMergePatch implements ModelInterface,
     /**
      * Gets settings
      *
-     * @return array<string,string>|null
+     * @return array<string,mixed>|null
      */
     public function getSettings()
     {
@@ -310,7 +310,7 @@ class GameServerGameServerSettingsInputJsonMergePatch implements ModelInterface,
     /**
      * Sets settings
      *
-     * @param array<string,string>|null $settings settings
+     * @param array<string,mixed>|null $settings settings
      *
      * @return self
      */
