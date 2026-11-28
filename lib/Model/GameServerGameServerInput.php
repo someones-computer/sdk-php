@@ -63,7 +63,7 @@ class GameServerGameServerInput implements ModelInterface, ArrayAccess, \JsonSer
         'name' => 'string',
         'kind' => 'string',
         'version' => 'string',
-        'settings' => 'array<string,string>',
+        'settings' => 'array<string,mixed>',
         'volume' => 'string'
     ];
 
@@ -568,7 +568,7 @@ class GameServerGameServerInput implements ModelInterface, ArrayAccess, \JsonSer
     /**
      * Gets settings
      *
-     * @return array<string,string>|null
+     * @return array<string,mixed>|null
      */
     public function getSettings()
     {
@@ -578,7 +578,7 @@ class GameServerGameServerInput implements ModelInterface, ArrayAccess, \JsonSer
     /**
      * Sets settings
      *
-     * @param array<string,string>|null $settings The fields of the game's settings schema. A field left out takes its default.
+     * @param array<string,mixed>|null $settings The fields of the game's settings schema. A field left out takes its default.
      *
      * @return self
      */

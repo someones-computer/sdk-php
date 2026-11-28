@@ -61,7 +61,7 @@ class SwarmNode implements ModelInterface, ArrayAccess, \JsonSerializable
         'node_id' => 'string',
         'hostname' => 'string',
         'state' => 'string',
-        'capacity' => 'array<string,string>',
+        'capacity' => 'array<string,mixed>',
         'id' => 'string',
         'created_at' => '\DateTime',
         'updated_at' => '\DateTime'
@@ -463,7 +463,7 @@ class SwarmNode implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Gets capacity
      *
-     * @return array<string,string>|null
+     * @return array<string,mixed>|null
      */
     public function getCapacity()
     {
@@ -473,7 +473,7 @@ class SwarmNode implements ModelInterface, ArrayAccess, \JsonSerializable
     /**
      * Sets capacity
      *
-     * @param array<string,string>|null $capacity This node's share of the cluster's capacity, as the reconciler read it.
+     * @param array<string,mixed>|null $capacity This node's share of the cluster's capacity, as the reconciler read it.
      *
      * @return self
      */
