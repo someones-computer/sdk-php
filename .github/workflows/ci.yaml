@@ -8,11 +8,11 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    # The house image has PHP and composer baked in. setup-php downloaded them at run time and
+    # hung for 10 minutes on this runner. See docs/ci-runner.md in Grey.ooo/Someones.Computer.
+    container: registry.grey.ooo/ghcr.io/matthewbaggett/ci-runner:latest@sha256:ce551398c3e9cbb79389c68974e477f82e313fa06979a6f2e164d237474fc3b3
     steps:
       - uses: actions/checkout@v4
-      - uses: shivammathur/setup-php@v2
-        with:
-          php-version: "8.4"
       - run: composer validate --no-check-publish
       - run: composer install --no-interaction --prefer-dist
       - name: Lint
