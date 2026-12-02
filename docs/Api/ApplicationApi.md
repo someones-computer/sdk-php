@@ -220,12 +220,12 @@ $apiInstance = new SomeonesComputer\Sdk\Api\ApplicationApi(
     $config
 );
 $page = 1; // int | The collection page number
-$slug = 'slug_example'; // string | 
-$slug2 = array('slug_example'); // string[] | 
-$organization = 'organization_example'; // string | 
-$organization2 = array('organization_example'); // string[] | 
-$organization_slug = 'organization_slug_example'; // string | 
-$organization_slug2 = array('organization_slug_example'); // string[] | 
+$slug = 'slug_example'; // string | Only applications with this exact slug.
+$slug2 = array('slug_example'); // string[] | Only applications with this exact slug.
+$organization = 'organization_example'; // string | Only applications of this organization, by IRI.
+$organization2 = array('organization_example'); // string[] | Only applications of this organization, by IRI.
+$organization_slug = 'organization_slug_example'; // string | Only applications of the organization with this exact slug.
+$organization_slug2 = array('organization_slug_example'); // string[] | Only applications of the organization with this exact slug.
 
 try {
     $result = $apiInstance->applicationsList($page, $slug, $slug2, $organization, $organization2, $organization_slug, $organization_slug2);
@@ -240,12 +240,12 @@ try {
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
 | **page** | **int**| The collection page number | [optional] [default to 1] |
-| **slug** | **string**|  | [optional] |
-| **slug2** | [**string[]**](../Model/string.md)|  | [optional] |
-| **organization** | **string**|  | [optional] |
-| **organization2** | [**string[]**](../Model/string.md)|  | [optional] |
-| **organization_slug** | **string**|  | [optional] |
-| **organization_slug2** | [**string[]**](../Model/string.md)|  | [optional] |
+| **slug** | **string**| Only applications with this exact slug. | [optional] |
+| **slug2** | [**string[]**](../Model/string.md)| Only applications with this exact slug. | [optional] |
+| **organization** | **string**| Only applications of this organization, by IRI. | [optional] |
+| **organization2** | [**string[]**](../Model/string.md)| Only applications of this organization, by IRI. | [optional] |
+| **organization_slug** | **string**| Only applications of the organization with this exact slug. | [optional] |
+| **organization_slug2** | [**string[]**](../Model/string.md)| Only applications of the organization with this exact slug. | [optional] |
 
 ### Return type
 

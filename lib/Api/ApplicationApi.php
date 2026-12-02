@@ -982,12 +982,12 @@ class ApplicationApi
      * Retrieves the collection of Application resources.
      *
      * @param  int|null $page The collection page number (optional, default to 1)
-     * @param  string|null $slug  (optional)
-     * @param  string[]|null $slug2  (optional)
-     * @param  string|null $organization  (optional)
-     * @param  string[]|null $organization2  (optional)
-     * @param  string|null $organization_slug  (optional)
-     * @param  string[]|null $organization_slug2  (optional)
+     * @param  string|null $slug Only applications with this exact slug. (optional)
+     * @param  string[]|null $slug2 Only applications with this exact slug. (optional)
+     * @param  string|null $organization Only applications of this organization, by IRI. (optional)
+     * @param  string[]|null $organization2 Only applications of this organization, by IRI. (optional)
+     * @param  string|null $organization_slug Only applications of the organization with this exact slug. (optional)
+     * @param  string[]|null $organization_slug2 Only applications of the organization with this exact slug. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['applicationsList'] to see the possible values for this operation
      *
      * @throws \SomeonesComputer\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1006,12 +1006,12 @@ class ApplicationApi
      * Retrieves the collection of Application resources.
      *
      * @param  int|null $page The collection page number (optional, default to 1)
-     * @param  string|null $slug  (optional)
-     * @param  string[]|null $slug2  (optional)
-     * @param  string|null $organization  (optional)
-     * @param  string[]|null $organization2  (optional)
-     * @param  string|null $organization_slug  (optional)
-     * @param  string[]|null $organization_slug2  (optional)
+     * @param  string|null $slug Only applications with this exact slug. (optional)
+     * @param  string[]|null $slug2 Only applications with this exact slug. (optional)
+     * @param  string|null $organization Only applications of this organization, by IRI. (optional)
+     * @param  string[]|null $organization2 Only applications of this organization, by IRI. (optional)
+     * @param  string|null $organization_slug Only applications of the organization with this exact slug. (optional)
+     * @param  string[]|null $organization_slug2 Only applications of the organization with this exact slug. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['applicationsList'] to see the possible values for this operation
      *
      * @throws \SomeonesComputer\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1097,12 +1097,12 @@ class ApplicationApi
      * Retrieves the collection of Application resources.
      *
      * @param  int|null $page The collection page number (optional, default to 1)
-     * @param  string|null $slug  (optional)
-     * @param  string[]|null $slug2  (optional)
-     * @param  string|null $organization  (optional)
-     * @param  string[]|null $organization2  (optional)
-     * @param  string|null $organization_slug  (optional)
-     * @param  string[]|null $organization_slug2  (optional)
+     * @param  string|null $slug Only applications with this exact slug. (optional)
+     * @param  string[]|null $slug2 Only applications with this exact slug. (optional)
+     * @param  string|null $organization Only applications of this organization, by IRI. (optional)
+     * @param  string[]|null $organization2 Only applications of this organization, by IRI. (optional)
+     * @param  string|null $organization_slug Only applications of the organization with this exact slug. (optional)
+     * @param  string[]|null $organization_slug2 Only applications of the organization with this exact slug. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['applicationsList'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1124,12 +1124,12 @@ class ApplicationApi
      * Retrieves the collection of Application resources.
      *
      * @param  int|null $page The collection page number (optional, default to 1)
-     * @param  string|null $slug  (optional)
-     * @param  string[]|null $slug2  (optional)
-     * @param  string|null $organization  (optional)
-     * @param  string[]|null $organization2  (optional)
-     * @param  string|null $organization_slug  (optional)
-     * @param  string[]|null $organization_slug2  (optional)
+     * @param  string|null $slug Only applications with this exact slug. (optional)
+     * @param  string[]|null $slug2 Only applications with this exact slug. (optional)
+     * @param  string|null $organization Only applications of this organization, by IRI. (optional)
+     * @param  string[]|null $organization2 Only applications of this organization, by IRI. (optional)
+     * @param  string|null $organization_slug Only applications of the organization with this exact slug. (optional)
+     * @param  string[]|null $organization_slug2 Only applications of the organization with this exact slug. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['applicationsList'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1180,12 +1180,12 @@ class ApplicationApi
      * Create request for operation 'applicationsList'
      *
      * @param  int|null $page The collection page number (optional, default to 1)
-     * @param  string|null $slug  (optional)
-     * @param  string[]|null $slug2  (optional)
-     * @param  string|null $organization  (optional)
-     * @param  string[]|null $organization2  (optional)
-     * @param  string|null $organization_slug  (optional)
-     * @param  string[]|null $organization_slug2  (optional)
+     * @param  string|null $slug Only applications with this exact slug. (optional)
+     * @param  string[]|null $slug2 Only applications with this exact slug. (optional)
+     * @param  string|null $organization Only applications of this organization, by IRI. (optional)
+     * @param  string[]|null $organization2 Only applications of this organization, by IRI. (optional)
+     * @param  string|null $organization_slug Only applications of the organization with this exact slug. (optional)
+     * @param  string[]|null $organization_slug2 Only applications of the organization with this exact slug. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['applicationsList'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1224,7 +1224,7 @@ class ApplicationApi
             'slug', // param base name
             'string', // openApiType
             'form', // style
-            false, // explode
+            true, // explode
             false // required
         ) ?? []);
         // query params
@@ -1232,7 +1232,7 @@ class ApplicationApi
             $slug2,
             'slug[]', // param base name
             'array', // openApiType
-            'form', // style
+            'deepObject', // style
             true, // explode
             false // required
         ) ?? []);
@@ -1242,7 +1242,7 @@ class ApplicationApi
             'organization', // param base name
             'string', // openApiType
             'form', // style
-            false, // explode
+            true, // explode
             false // required
         ) ?? []);
         // query params
@@ -1250,7 +1250,7 @@ class ApplicationApi
             $organization2,
             'organization[]', // param base name
             'array', // openApiType
-            'form', // style
+            'deepObject', // style
             true, // explode
             false // required
         ) ?? []);
@@ -1260,7 +1260,7 @@ class ApplicationApi
             'organization.slug', // param base name
             'string', // openApiType
             'form', // style
-            false, // explode
+            true, // explode
             false // required
         ) ?? []);
         // query params
@@ -1268,7 +1268,7 @@ class ApplicationApi
             $organization_slug2,
             'organization.slug[]', // param base name
             'array', // openApiType
-            'form', // style
+            'deepObject', // style
             true, // explode
             false // required
         ) ?? []);
