@@ -982,8 +982,8 @@ class OrganizationApi
      * Retrieves the collection of Organization resources.
      *
      * @param  int|null $page The collection page number (optional, default to 1)
-     * @param  string|null $slug  (optional)
-     * @param  string[]|null $slug2  (optional)
+     * @param  string|null $slug Only the organization with this exact slug. (optional)
+     * @param  string[]|null $slug2 Only the organization with this exact slug. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['organizationsList'] to see the possible values for this operation
      *
      * @throws \SomeonesComputer\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1002,8 +1002,8 @@ class OrganizationApi
      * Retrieves the collection of Organization resources.
      *
      * @param  int|null $page The collection page number (optional, default to 1)
-     * @param  string|null $slug  (optional)
-     * @param  string[]|null $slug2  (optional)
+     * @param  string|null $slug Only the organization with this exact slug. (optional)
+     * @param  string[]|null $slug2 Only the organization with this exact slug. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['organizationsList'] to see the possible values for this operation
      *
      * @throws \SomeonesComputer\Sdk\ApiException on non-2xx response or if the response body is not in the expected format
@@ -1089,8 +1089,8 @@ class OrganizationApi
      * Retrieves the collection of Organization resources.
      *
      * @param  int|null $page The collection page number (optional, default to 1)
-     * @param  string|null $slug  (optional)
-     * @param  string[]|null $slug2  (optional)
+     * @param  string|null $slug Only the organization with this exact slug. (optional)
+     * @param  string[]|null $slug2 Only the organization with this exact slug. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['organizationsList'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1112,8 +1112,8 @@ class OrganizationApi
      * Retrieves the collection of Organization resources.
      *
      * @param  int|null $page The collection page number (optional, default to 1)
-     * @param  string|null $slug  (optional)
-     * @param  string[]|null $slug2  (optional)
+     * @param  string|null $slug Only the organization with this exact slug. (optional)
+     * @param  string[]|null $slug2 Only the organization with this exact slug. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['organizationsList'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1164,8 +1164,8 @@ class OrganizationApi
      * Create request for operation 'organizationsList'
      *
      * @param  int|null $page The collection page number (optional, default to 1)
-     * @param  string|null $slug  (optional)
-     * @param  string[]|null $slug2  (optional)
+     * @param  string|null $slug Only the organization with this exact slug. (optional)
+     * @param  string[]|null $slug2 Only the organization with this exact slug. (optional)
      * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['organizationsList'] to see the possible values for this operation
      *
      * @throws \InvalidArgumentException
@@ -1200,7 +1200,7 @@ class OrganizationApi
             'slug', // param base name
             'string', // openApiType
             'form', // style
-            false, // explode
+            true, // explode
             false // required
         ) ?? []);
         // query params
@@ -1208,7 +1208,7 @@ class OrganizationApi
             $slug2,
             'slug[]', // param base name
             'array', // openApiType
-            'form', // style
+            'deepObject', // style
             true, // explode
             false // required
         ) ?? []);

@@ -220,8 +220,8 @@ $apiInstance = new SomeonesComputer\Sdk\Api\OrganizationApi(
     $config
 );
 $page = 1; // int | The collection page number
-$slug = 'slug_example'; // string | 
-$slug2 = array('slug_example'); // string[] | 
+$slug = 'slug_example'; // string | Only the organization with this exact slug.
+$slug2 = array('slug_example'); // string[] | Only the organization with this exact slug.
 
 try {
     $result = $apiInstance->organizationsList($page, $slug, $slug2);
@@ -236,8 +236,8 @@ try {
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
 | **page** | **int**| The collection page number | [optional] [default to 1] |
-| **slug** | **string**|  | [optional] |
-| **slug2** | [**string[]**](../Model/string.md)|  | [optional] |
+| **slug** | **string**| Only the organization with this exact slug. | [optional] |
+| **slug2** | [**string[]**](../Model/string.md)| Only the organization with this exact slug. | [optional] |
 
 ### Return type
 
